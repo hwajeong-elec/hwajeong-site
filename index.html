@@ -736,6 +736,37 @@ body.modal-open{overflow:hidden}
   .hero-ctas .btn-lg{font-size:15.5px;padding:0 16px}
 }
 
+/* =========================================================
+   v13 — 갤러리 필터 한 줄 정렬 · 카드 번호 알약 (≤768px 전용 · 데스크톱 >980px 불변)
+   ========================================================= */
+@media (max-width:768px){
+  /* 카드 우상단 01/02/03: 도안 선 위에 그대로 얹히지 않도록 흰 알약 배경 */
+  .g-idx{
+    top:14px;right:14px;
+    display:inline-flex;align-items:center;justify-content:center;
+    height:29px;padding:0 10px;
+    border-radius:999px;
+    background:rgba(255,255,255,.94);
+    border:1px solid #E2E8F0;
+    color:#64748B;
+    font-size:12px;line-height:1;letter-spacing:.08em;
+    box-shadow:0 1px 2px rgba(15,23,42,.05);
+    -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  }
+  /* 모달에서는 우상단 닫기 버튼과 겹치므로 번호를 숨긴다 */
+  .gl-media .g-idx{display:none}
+}
+@media (max-width:620px){
+  /* 필터 4개를 한 줄로: 360~430px에서 넘침 0px, 430px 이상은 v12 크기(15.5px) 유지 */
+  .g-filters{flex-wrap:nowrap;gap:clamp(5px,1.5vw,10px)}
+  .g-filter{height:40px;padding:0 clamp(10px,2.9vw,15px);font-size:clamp(13px,3.55vw,15.5px);letter-spacing:-.02em}
+}
+@media (max-width:350px){
+  /* 320px: 한 줄 유지용 미세 축소 (v12의 320px 가로 넘침 0 유지) */
+  .g-filters{gap:4px}
+  .g-filter{font-size:12px;padding:0 8px}
+}
+
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .js .reveal{opacity:1;transform:none;transition:none}
