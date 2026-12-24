@@ -271,7 +271,7 @@ ul{margin:0;padding:0;list-style:none}
 .service-list svg{width:18px;height:18px;flex-shrink:0;margin-top:3px;color:var(--accent)}
 
 /* ---------- Why ---------- */
-.why-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.why-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .why-card{
   position:relative;overflow:hidden;padding:26px 24px 24px;
   background:#fff;border:1px solid #E5E7EB;border-radius:16px;
@@ -286,7 +286,7 @@ ul{margin:0;padding:0;list-style:none}
 .why-card p{font-size:14.5px;line-height:1.75;color:#475569}
 
 /* ---------- Process ---------- */
-.process-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.process-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .step{position:relative;display:flex;flex-direction:column;min-width:0}
 .step-top{position:relative;display:flex;align-items:center;gap:12px;margin-bottom:14px}
 .step:not(:last-child) .step-top::after{
@@ -525,11 +525,11 @@ body.modal-open{overflow:hidden}
   .about-grid{grid-template-columns:1fr;gap:48px}
   .about-body{max-width:640px;margin:0 auto;width:100%}
   .services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .why-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .why-grid{grid-template-columns:1fr}
   .hero-inner{padding-top:72px;padding-bottom:84px;min-height:0}
 }
 @media (max-width:980px){
-  .process-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+  .process-grid{grid-template-columns:1fr;gap:22px}
   .step:not(:last-child) .step-top::after{display:none}
   .quote-head{margin-bottom:32px}
   .quote-head .lead{max-width:640px}
@@ -645,7 +645,7 @@ body.modal-open{overflow:hidden}
   "taxID":"392-32-01758",
   "address":{
     "@type":"PostalAddress",
-    "streetAddress":"부산광역시 강서구 에코2로 127, A1 - F855 (반도아이비플래닛)",
+    "streetAddress":"부산광역시 강서구 에코2로 127, A1 - F855 (반도아이비플래닛) 화정",
     "addressLocality":"강서구, 부산광역시",
     "addressCountry":"KR"
   },
@@ -862,7 +862,7 @@ body.modal-open{overflow:hidden}
     <div class="section-head center reveal">
       <p class="eyebrow">Why HWAJEONG</p>
       <h2 class="section-title" id="why-title">화정을 선택하는 이유</h2>
-      <p class="section-sub">말보다, 현장에서 확인되는 네 가지 기준을 지킵니다.</p>
+      <p class="section-sub">말보다, 현장에서 확인되는 세 가지 기준을 지킵니다.</p>
     </div>
 
     <div class="why-grid">
@@ -880,21 +880,12 @@ body.modal-open{overflow:hidden}
         <div class="why-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2.5L4.5 13.5H11l-1 8L18.5 10H12l1-7.5z"/></svg>
         </div>
-        <h3>신속한 납기·대응</h3>
-        <p>상담부터 견적, 납품까지 불필요한 단계를 줄여 요청 사항에 빠르게 대응합니다.</p>
+        <h3>합리적인 견적 · 신속 납기</h3>
+        <p>사양과 수량을 투명하게 확인해 꼭 필요한 범위로 견적드리고, 상담부터 납품까지 빠르게 대응합니다.</p>
       </article>
 
       <article class="why-card reveal d2">
         <span class="wnum" aria-hidden="true">03</span>
-        <div class="why-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.6" cy="7.6" r="1.3" fill="currentColor" stroke="none"/></svg>
-        </div>
-        <h3>합리적인 견적</h3>
-        <p>사양과 수량을 투명하게 확인한 뒤, 꼭 필요한 범위로 견적을 드립니다.</p>
-      </article>
-
-      <article class="why-card reveal d3">
-        <span class="wnum" aria-hidden="true">04</span>
         <div class="why-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 4.5-9 4.5-9-4.5L12 3z"/><path d="M3 12l9 4.5 9-4.5"/><path d="M3 16.5L12 21l9-4.5"/></svg>
         </div>
@@ -911,7 +902,7 @@ body.modal-open{overflow:hidden}
     <div class="section-head center reveal">
       <p class="eyebrow">Work Process</p>
       <h2 class="section-title" id="process-title">진행 절차</h2>
-      <p class="section-sub">문의부터 사후관리까지, 네 단계로 진행됩니다.</p>
+      <p class="section-sub">문의부터 사후관리까지, 세 단계로 진행됩니다.</p>
     </div>
 
     <div class="process-grid">
@@ -920,8 +911,8 @@ body.modal-open{overflow:hidden}
           <div class="step-num">01</div>
         </div>
         <div class="step-card">
-          <h3>문의·상담</h3>
-          <p>전화·이메일·견적 폼으로 요청 사항을 남겨주시면 내용을 확인하고 연락드립니다.</p>
+          <h3>문의 · 사양 검토</h3>
+          <p>전화·이메일·견적 폼으로 요청을 받아 설치 환경·용량·사용 조건을 함께 검토합니다.</p>
         </div>
       </div>
 
@@ -930,8 +921,8 @@ body.modal-open{overflow:hidden}
           <div class="step-num">02</div>
         </div>
         <div class="step-card">
-          <h3>현장·사양 검토</h3>
-          <p>설치 환경과 용량, 사용 조건을 확인해 제작·구축에 필요한 사양을 정리합니다.</p>
+          <h3>견적 · 제작/납품</h3>
+          <p>확정된 사양 기준으로 견적을 안내하고, 제작 또는 부자재 납품을 진행합니다.</p>
         </div>
       </div>
 
@@ -940,18 +931,8 @@ body.modal-open{overflow:hidden}
           <div class="step-num">03</div>
         </div>
         <div class="step-card">
-          <h3>맞춤 견적 · 제작/납품</h3>
-          <p>확정된 사양을 기준으로 견적을 안내하고, 제작 또는 부자재 납품을 진행합니다.</p>
-        </div>
-      </div>
-
-      <div class="step reveal d3">
-        <div class="step-top">
-          <div class="step-num">04</div>
-        </div>
-        <div class="step-card">
-          <h3>검수·사후관리</h3>
-          <p>납품·구축 후 검수를 진행하고, 이후 유지보수와 추가 문의에 대응합니다.</p>
+          <h3>검수 · 사후관리</h3>
+          <p>납품·구축 후 검수를 마치고, 이후 유지보수와 추가 문의에 대응합니다.</p>
         </div>
       </div>
     </div>
@@ -1158,14 +1139,14 @@ body.modal-open{overflow:hidden}
               </span>
               <div>
                 <div class="ci-label">주소</div>
-                <span class="ci-value">부산광역시 강서구 에코2로 127, <span class="nb">A1 - F855 (반도아이비플래닛)</span></span>
+                <span class="ci-value">부산광역시 강서구 에코2로 127, <span class="nb">A1 - F855</span> <span class="nb">(반도아이비플래닛) 화정</span></span>
               </div>
             </li>
           </ul>
 
           <div class="contact-map">
-            <iframe src="https://maps.google.com/maps?q=%EB%B0%98%EB%8F%84%EC%95%84%EC%9D%B4%EB%B9%84%ED%94%8C%EB%9E%98%EB%8B%9B%20%EB%AA%85%EC%A7%80%20%EC%97%90%EC%BD%942%EB%A1%9C%20127&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed" title="화정 사무실 위치 지도 — 부산광역시 강서구 에코2로 127 반도아이비플래닛" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-            <a class="contact-map-link" href="https://maps.google.com/?cid=6045625572022751966" target="_blank" rel="noopener noreferrer">
+            <iframe src="https://www.google.com/maps/embed?origin=mfe&amp;pb=!1m4!3m2!1m1!4s10542643264148972087!6i17" title="화정 사무실 위치 지도 — 부산광역시 강서구 에코2로 127, A1 - F855 (반도아이비플래닛) 화정" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            <a class="contact-map-link" href="https://maps.google.com/?cid=10542643264148972087" target="_blank" rel="noopener noreferrer">
               <span>구글 지도에서 크게 보기</span>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
             </a>
@@ -1275,7 +1256,7 @@ body.modal-open{overflow:hidden}
       <span>상호 화정 (HWAJEONG)</span>
       <span>대표 최성원</span>
       <span>사업자등록번호 392-32-01758</span>
-      <span>주소 부산광역시 강서구 에코2로 127, A1 - F855 (반도아이비플래닛)</span>
+      <span>주소 부산광역시 강서구 에코2로 127, A1 - F855 (반도아이비플래닛) 화정</span>
       <span>TEL <a href="tel:050714392704">0507-1439-2704</a></span>
       <span>EMAIL <a href="mailto:swchoi@hwa-jeong.com">swchoi@hwa-jeong.com</a></span>
     </div>
@@ -1658,7 +1639,7 @@ body.modal-open{overflow:hidden}
     "date": "2026.12.23",
     "body": [
       "화정 사무실을 아래 주소로 이전하였습니다. 앞으로도 더 나은 서비스로 찾아뵙겠습니다.",
-      "새 주소: 부산광역시 강서구 에코2로 127, A1 - F855 (반도아이비플래닛)",
+      "새 주소: 부산광역시 강서구 에코2로 127, A1 - F855 (반도아이비플래닛) 화정",
       "대표 연락처: 0507-1439-2704 / 이메일: swchoi@hwa-jeong.com",
       "방문 상담을 원하시면 미리 전화로 연락 주시면 자리를 안내해 드리겠습니다."
     ]
