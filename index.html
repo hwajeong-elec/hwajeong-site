@@ -309,12 +309,12 @@ ul{margin:0;padding:0;list-style:none}
 .step-card p{font-size:14.5px;line-height:1.75;color:var(--slate-600)}
 
 /* ---------- Quote ---------- */
-.quote-grid{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:48px;align-items:start}
-.quote-intro{min-width:0}
-.quote-intro .lead{font-size:16.5px;line-height:1.8;color:#475569;margin-bottom:28px}
-.contact-card{background:#fff;border:1px solid #E5E7EB;border-radius:18px;padding:22px 24px 24px;box-shadow:0 18px 40px -28px rgba(15,23,42,.25), 0 1px 2px rgba(15,23,42,.04);min-width:0}
-.contact-list{margin-bottom:20px}
-.contact-item{display:flex;align-items:flex-start;gap:14px;padding:15px 4px;border-bottom:1px solid #E5E7EB}
+.quote-head{min-width:0;margin-bottom:38px}
+.quote-head .lead{font-size:16.5px;line-height:1.8;color:#475569;max-width:680px}
+.quote-grid{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:48px;align-items:stretch}
+.contact-card{display:flex;flex-direction:column;height:100%;background:#fff;border:1px solid #E5E7EB;border-radius:18px;padding:22px 24px 24px;box-shadow:0 18px 40px -28px rgba(15,23,42,.25), 0 1px 2px rgba(15,23,42,.04);min-width:0}
+.contact-list{margin-bottom:16px}
+.contact-item{display:flex;align-items:flex-start;gap:14px;padding:12px 4px;border-bottom:1px solid #E5E7EB}
 .contact-item:last-child{border-bottom:0}
 .ci-icon{width:42px;height:42px;flex-shrink:0;border-radius:12px;display:grid;place-items:center;background:#EFF6FF;color:#2563EB}
 .ci-icon.amber{background:#FEF3C7;color:#B45309}
@@ -331,13 +331,14 @@ ul{margin:0;padding:0;list-style:none}
 .contact-actions{display:grid;gap:10px}
 
 /* ---------- Contact map (v8) ---------- */
-.contact-map{margin:0 0 18px;border:1px solid #E5E7EB;border-radius:14px;overflow:hidden;background:#F1F5F9}
-.contact-map iframe{display:block;width:100%;height:230px;border:0}
+.contact-map{display:flex;flex-direction:column;flex:1 1 auto;min-height:0;margin:0 0 18px;border:1px solid #E5E7EB;border-radius:14px;overflow:hidden;background:#F1F5F9}
+.contact-map iframe{display:block;width:100%;flex:1 1 auto;min-height:230px;height:auto;border:0}
 .contact-map-link{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 14px;font-size:13px;font-weight:700;letter-spacing:-.01em;color:#1D4ED8;text-decoration:none;background:#F8FAFC;border-top:1px solid #E5E7EB;transition:background .2s ease}
 .contact-map-link:hover{background:#EFF6FF}
 .contact-map-link svg{width:15px;height:15px;flex-shrink:0}
 
-.form-card{background:#fff;border:1px solid #E5E7EB;border-radius:20px;padding:32px;color:var(--slate-800);box-shadow:0 24px 50px -30px rgba(15,23,42,.22), 0 1px 2px rgba(15,23,42,.04);position:relative;min-width:0}
+.form-card{display:flex;flex-direction:column;height:100%;background:#fff;border:1px solid #E5E7EB;border-radius:20px;padding:32px;color:var(--slate-800);box-shadow:0 24px 50px -30px rgba(15,23,42,.22), 0 1px 2px rgba(15,23,42,.04);position:relative;min-width:0}
+#quote-form{display:flex;flex-direction:column;flex:1;min-height:0}
 .form-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:24px}
 .form-head h3{font-size:23px;font-weight:800;letter-spacing:-.02em;color:var(--slate-900);margin-bottom:6px}
 .form-head p{font-size:14px;line-height:1.6;color:var(--slate-500)}
@@ -365,7 +366,7 @@ ul{margin:0;padding:0;list-style:none}
 .field.error input,.field.error select,.field.error textarea{border-color:#DC2626;background:#FFFDFD;box-shadow:0 0 0 4px rgba(220,38,38,.06)}
 .field .err{display:none;font-size:13px;font-weight:600;color:#DC2626;line-height:1.4}
 .field.error .err{display:block}
-.form-submit{margin-top:20px}
+.form-submit{margin-top:auto;padding-top:20px}
 .form-note{font-size:12.5px;line-height:1.7;color:var(--slate-500);margin-top:16px}
 .form-note-sub{display:block;margin-top:4px;color:#94A3B8}
 
@@ -530,8 +531,9 @@ body.modal-open{overflow:hidden}
 @media (max-width:980px){
   .process-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
   .step:not(:last-child) .step-top::after{display:none}
-  .quote-grid{grid-template-columns:1fr;gap:36px}
-  .quote-intro .lead{max-width:640px}
+  .quote-head{margin-bottom:32px}
+  .quote-head .lead{max-width:640px}
+  .quote-grid{grid-template-columns:1fr;gap:32px}
   .hero-inner{grid-template-columns:1fr;gap:28px}
   .hero-visual{order:2;margin-top:68px}
 }
@@ -594,7 +596,7 @@ body.modal-open{overflow:hidden}
   .contact-item{padding:13px 2px;gap:12px}
   .contact-item .ci-value.phone{font-size:22px}
   .contact-map{margin-bottom:14px}
-  .contact-map iframe{height:190px}
+  .contact-map iframe{height:190px;min-height:190px}
   .contact-map-link{padding:10px 12px;font-size:12.5px}
   .about-logo{width:min(64%, 240px)}
   .about-mark-rule{margin:24px 0 12px}
@@ -789,7 +791,6 @@ body.modal-open{overflow:hidden}
       <ul class="about-meta" aria-label="회사 요약">
         <li><span class="k">EST.</span><span>2025. 10</span></li>
         <li><span class="k">BASE</span><span>BUSAN, KR</span></li>
-        <li><span class="k">REP.</span><span>최성원</span></li>
       </ul>
     </div>
   </div>
@@ -1007,37 +1008,6 @@ body.modal-open{overflow:hidden}
         </span>
       </button>
 
-      <button type="button" class="g-card" data-cat="panel" data-cat-label="배전반·판넬" data-title="분전반·자동제어반 구성" data-note="실제 현장 사진 업로드 예정" aria-haspopup="dialog" aria-controls="gallery-modal" aria-label="분전반·자동제어반 구성 크게 보기">
-        <span class="g-media">
-          <svg class="g-blueprint" viewBox="0 0 320 240" preserveAspectRatio="xMidYMid slice" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="118" y="22" width="176" height="196" rx="5"/>
-            <path d="M118 62h176M118 104h176M118 146h176M118 188h176"/>
-            <rect x="134" y="34" width="26" height="16" rx="2"/><rect x="168" y="34" width="26" height="16" rx="2"/><rect x="202" y="34" width="26" height="16" rx="2"/><rect x="236" y="34" width="40" height="16" rx="2"/>
-            <rect x="134" y="76" width="26" height="16" rx="2"/><rect x="168" y="76" width="26" height="16" rx="2"/><rect x="202" y="76" width="26" height="16" rx="2"/><rect x="236" y="76" width="40" height="16" rx="2"/>
-            <circle cx="146" cy="122" r="6"/><circle cx="182" cy="122" r="6"/><circle cx="218" cy="122" r="6"/>
-            <path d="M146 128v16M182 128v16M218 128v16"/>
-            <path d="M134 164h120M134 176h92"/>
-            <rect x="134" y="194" width="140" height="10" rx="2"/>
-          </svg>
-          <span class="g-plate"><span class="g-plate-dot"></span>PANEL</span>
-          <span class="g-idx" aria-hidden="true">02</span>
-          <span class="g-ph">
-            <svg class="g-ph-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M8 20V12a4 4 0 0 1 4-4h8"/><path d="M44 8h8a4 4 0 0 1 4 4v8"/>
-              <path d="M56 44v8a4 4 0 0 1-4 4h-8"/><path d="M20 56h-8a4 4 0 0 1-4-4v-8"/>
-              <rect x="20" y="22" width="24" height="20" rx="2.5"/>
-              <path d="M26 36l5.5-5.5 4 4L39 31l5 5"/><circle cx="27" cy="27.5" r="1.6"/>
-            </svg>
-            <span class="g-ph-label">사진 준비 중</span>
-          </span>
-        </span>
-        <span class="g-info">
-          <span class="g-tag">배전반·판넬</span>
-          <span class="g-title">분전반·자동제어반 구성</span>
-          <span class="g-note">실제 현장 사진 업로드 예정</span>
-        </span>
-      </button>
-
       <button type="button" class="g-card" data-cat="parts" data-cat-label="자동화 부자재" data-title="FA 센서 · PLC 부자재" data-note="실제 현장 사진 업로드 예정" aria-haspopup="dialog" aria-controls="gallery-modal" aria-label="FA 센서 · PLC 부자재 크게 보기">
         <span class="g-media">
           <svg class="g-blueprint" viewBox="0 0 320 240" preserveAspectRatio="xMidYMid slice" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -1055,7 +1025,7 @@ body.modal-open{overflow:hidden}
             <path d="M134 190h12"/>
           </svg>
           <span class="g-plate"><span class="g-plate-dot"></span>PARTS</span>
-          <span class="g-idx" aria-hidden="true">03</span>
+          <span class="g-idx" aria-hidden="true">02</span>
           <span class="g-ph">
             <svg class="g-ph-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M8 20V12a4 4 0 0 1 4-4h8"/><path d="M44 8h8a4 4 0 0 1 4 4v8"/>
@@ -1069,41 +1039,6 @@ body.modal-open{overflow:hidden}
         <span class="g-info">
           <span class="g-tag">자동화 부자재</span>
           <span class="g-title">FA 센서 · PLC 부자재</span>
-          <span class="g-note">실제 현장 사진 업로드 예정</span>
-        </span>
-      </button>
-
-      <button type="button" class="g-card" data-cat="parts" data-cat-label="자동화 부자재" data-title="전장 부자재 · 케이블" data-note="실제 현장 사진 업로드 예정" aria-haspopup="dialog" aria-controls="gallery-modal" aria-label="전장 부자재 · 케이블 크게 보기">
-        <span class="g-media">
-          <svg class="g-blueprint" viewBox="0 0 320 240" preserveAspectRatio="xMidYMid slice" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="122" y="38" width="68" height="68" rx="6"/>
-            <path d="M122 56h-14M122 74h-14M122 92h-14M190 56h14M190 74h14M190 92h14"/>
-            <circle cx="142" cy="60" r="3.6"/><circle cx="170" cy="60" r="3.6"/>
-            <path d="M136 84h40"/>
-            <rect x="222" y="76" width="68" height="68" rx="6"/>
-            <path d="M222 94h-14M222 112h-14M222 130h-14M290 94h14M290 112h14M290 130h14"/>
-            <circle cx="242" cy="98" r="3.6"/><circle cx="270" cy="98" r="3.6"/>
-            <path d="M236 122h40"/>
-            <rect x="146" y="166" width="160" height="24" rx="4"/>
-            <path d="M162 178h128"/>
-            <circle cx="118" cy="190" r="16"/><circle cx="118" cy="190" r="4.5"/>
-            <path d="M134 190h12"/>
-          </svg>
-          <span class="g-plate"><span class="g-plate-dot"></span>PARTS</span>
-          <span class="g-idx" aria-hidden="true">04</span>
-          <span class="g-ph">
-            <svg class="g-ph-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M8 20V12a4 4 0 0 1 4-4h8"/><path d="M44 8h8a4 4 0 0 1 4 4v8"/>
-              <path d="M56 44v8a4 4 0 0 1-4 4h-8"/><path d="M20 56h-8a4 4 0 0 1-4-4v-8"/>
-              <rect x="20" y="22" width="24" height="20" rx="2.5"/>
-              <path d="M26 36l5.5-5.5 4 4L39 31l5 5"/><circle cx="27" cy="27.5" r="1.6"/>
-            </svg>
-            <span class="g-ph-label">사진 준비 중</span>
-          </span>
-        </span>
-        <span class="g-info">
-          <span class="g-tag">자동화 부자재</span>
-          <span class="g-title">전장 부자재 · 케이블</span>
           <span class="g-note">실제 현장 사진 업로드 예정</span>
         </span>
       </button>
@@ -1122,7 +1057,7 @@ body.modal-open{overflow:hidden}
             <path d="M136 126l-24 40"/><circle cx="100" cy="178" r="6"/>
           </svg>
           <span class="g-plate"><span class="g-plate-dot"></span>NETWORK</span>
-          <span class="g-idx" aria-hidden="true">05</span>
+          <span class="g-idx" aria-hidden="true">03</span>
           <span class="g-ph">
             <svg class="g-ph-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M8 20V12a4 4 0 0 1 4-4h8"/><path d="M44 8h8a4 4 0 0 1 4 4v8"/>
@@ -1136,38 +1071,6 @@ body.modal-open{overflow:hidden}
         <span class="g-info">
           <span class="g-tag">네트워크</span>
           <span class="g-title">공장·현장 네트워크 구축</span>
-          <span class="g-note">실제 현장 사진 업로드 예정</span>
-        </span>
-      </button>
-
-      <button type="button" class="g-card" data-cat="network" data-cat-label="네트워크" data-title="배선 정리 · 유지보수" data-note="실제 현장 사진 업로드 예정" aria-haspopup="dialog" aria-controls="gallery-modal" aria-label="배선 정리 · 유지보수 크게 보기">
-        <span class="g-media">
-          <svg class="g-blueprint" viewBox="0 0 320 240" preserveAspectRatio="xMidYMid slice" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="136" y="90" width="58" height="42" rx="5"/>
-            <path d="M150 111h30M165 101v20"/>
-            <path d="M194 111h32l34-56"/><circle cx="272" cy="42" r="12"/>
-            <path d="M194 111h32l34 62"/><circle cx="272" cy="188" r="12"/>
-            <path d="M136 111h-34l-26-50"/><circle cx="62" cy="48" r="12"/>
-            <path d="M136 111h-38l-28 64"/><circle cx="56" cy="190" r="12"/>
-            <path d="M136 94l-30-34"/><circle cx="90" cy="42" r="8"/>
-            <path d="M194 132l30 46"/><circle cx="234" cy="190" r="8"/>
-            <path d="M136 126l-24 40"/><circle cx="100" cy="178" r="6"/>
-          </svg>
-          <span class="g-plate"><span class="g-plate-dot"></span>NETWORK</span>
-          <span class="g-idx" aria-hidden="true">06</span>
-          <span class="g-ph">
-            <svg class="g-ph-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M8 20V12a4 4 0 0 1 4-4h8"/><path d="M44 8h8a4 4 0 0 1 4 4v8"/>
-              <path d="M56 44v8a4 4 0 0 1-4 4h-8"/><path d="M20 56h-8a4 4 0 0 1-4-4v-8"/>
-              <rect x="20" y="22" width="24" height="20" rx="2.5"/>
-              <path d="M26 36l5.5-5.5 4 4L39 31l5 5"/><circle cx="27" cy="27.5" r="1.6"/>
-            </svg>
-            <span class="g-ph-label">사진 준비 중</span>
-          </span>
-        </span>
-        <span class="g-info">
-          <span class="g-tag">네트워크</span>
-          <span class="g-title">배선 정리 · 유지보수</span>
           <span class="g-note">실제 현장 사진 업로드 예정</span>
         </span>
       </button>
@@ -1216,14 +1119,15 @@ body.modal-open{overflow:hidden}
 <!-- ================= QUOTE ================= -->
 <section class="section section-quote" id="quote" aria-labelledby="quote-title">
   <div class="container">
-    <div class="quote-grid">
-      <!-- Left: intro + contact -->
-      <div class="quote-intro reveal">
-        <p class="eyebrow">Contact · 견적 문의</p>
-        <h2 class="section-title" id="quote-title">필요한 사양을<br>알려주세요</h2>
-        <p class="lead">필요한 사양과 납기, 현장 조건을 남겨주시면 확인 후 순차적으로 연락드립니다.</p>
+    <div class="quote-head reveal">
+      <p class="eyebrow">Contact · 견적 문의</p>
+      <h2 class="section-title" id="quote-title">필요한 사양을<br>알려주세요</h2>
+      <p class="lead">필요한 사양과 납기, 현장 조건을 남겨주시면 확인 후 순차적으로 연락드립니다.</p>
+    </div>
 
-        <div class="contact-card">
+    <div class="quote-grid">
+      <!-- Left: contact -->
+      <div class="contact-card reveal">
           <ul class="contact-list">
             <li class="contact-item">
               <span class="ci-icon amber" aria-hidden="true">
@@ -1278,7 +1182,6 @@ body.modal-open{overflow:hidden}
             </button>
           </div>
         </div>
-      </div>
 
       <!-- Right: inquiry form -->
       <div class="form-card reveal d1">
@@ -1330,13 +1233,13 @@ body.modal-open{overflow:hidden}
               <textarea id="q-message" name="message" placeholder="상세 사양 · 수량 · 희망 납기 등을 적어주세요.&#10;예) 분전반 2대 제작, 380V 100A, 2월 중순 납기 희망" required aria-describedby="err-message"></textarea>
               <span class="err" id="err-message">문의 내용을 5자 이상 입력해 주세요.</span>
             </div>
+          </div>
 
-            <div class="field full form-submit">
-              <button type="submit" class="btn btn-primary btn-lg btn-block">
-                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7.5L12 13l8.5-5.5"/></svg>
-                견적 문의 보내기
-              </button>
-            </div>
+          <div class="field full form-submit">
+            <button type="submit" class="btn btn-primary btn-lg btn-block">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7.5L12 13l8.5-5.5"/></svg>
+              견적 문의 보내기
+            </button>
           </div>
 
           <p class="form-note">제출하면 입력한 내용이 담긴 메일 앱이 열리고, 전송 전에 내용을 확인할 수 있습니다. 작성하신 내용은 견적 상담 목적으로만 사용됩니다.</p>
