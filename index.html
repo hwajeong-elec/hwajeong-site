@@ -625,6 +625,117 @@ body.modal-open{overflow:hidden}
 @media (max-width:400px){
   .brand-logo{height:28px}
 }
+/* =========================================================
+   v12 — 모바일 가독성 확대 (≤768px 전용 · 데스크톱 >980px 불변)
+   ========================================================= */
+@media (max-width:768px){
+  /* 히어로 */
+  .hero-sub{font-size:18.5px}
+  .hero-lead{font-size:16.5px}
+  .hero-points{font-size:16px}
+  /* 버튼 */
+  .btn-lg{font-size:18px}
+  .btn-md{font-size:16px}
+  /* 공통 섹션 머리 */
+  .eyebrow{font-size:14px}
+  .section-sub{font-size:18.5px}
+  /* #about */
+  .about-mark-caption{font-size:12.5px}
+  .about-mark-kr{font-size:13.5px}
+  .about-eyebrow{font-size:12.5px}
+  .about-phil li{font-size:17.5px}
+  .about-meta li{font-size:14.5px}
+  .about-meta .k{font-size:12px}
+  /* #services */
+  .service-card h3{font-size:23px}
+  .service-card .desc{font-size:17.5px}
+  .service-list li{font-size:17px}
+  .service-list svg{width:19px;height:19px}
+  /* #why */
+  .why-card .wnum{font-size:12.5px}
+  .why-card h3{font-size:20.5px}
+  .why-card p{font-size:17px}
+  /* #process */
+  .step-badge{font-size:14px;padding:7px 13px}
+  .step-card h3{font-size:20px}
+  .step-card p{font-size:17px}
+  /* #gallery */
+  .g-filter{font-size:15.5px}
+  .g-plate{font-size:12px;height:29px}
+  .g-idx{font-size:12px}
+  .g-ph-label{font-size:14.5px;height:32px}
+  .g-tag{font-size:14px}
+  .g-title{font-size:19.5px}
+  .g-note{font-size:16px}
+  .gl-media .g-ph-label{font-size:15px;height:34px}
+  .gl-caption .g-title{font-size:20.5px}
+  .gl-note{font-size:16.5px}
+  /* #notice */
+  .n-badge{font-size:13.5px;height:28px}
+  .notice-item .n-title{font-size:18px}
+  .notice-item .n-date{font-size:14px}
+  .notice-modal-title{font-size:22px}
+  .notice-modal-body p{font-size:17.5px}
+  /* #quote */
+  .quote-head .lead{font-size:18.5px}
+  .contact-item .ci-label{font-size:15px}
+  .contact-item .ci-value{font-size:18px}
+  .contact-item .ci-value.phone{font-size:24px}
+  .contact-map-link{font-size:14.5px;padding:12px 14px}
+  .form-head h3{font-size:24.5px}
+  .form-head p{font-size:16.5px}
+  .form-badge{font-size:14px;padding:7px 12px}
+  .field label{font-size:16px}
+  .field label .opt{font-size:15px}
+  .field input,.field select,.field textarea{font-size:16.5px}
+  .field .err{font-size:14.5px}
+  .form-note{font-size:15px}
+  /* 푸터 */
+  .footer-slogan{font-size:12.5px}
+  .footer-tag{font-size:15px}
+  .footer-nav{font-size:16px}
+  .footer-info{font-size:15.5px}
+  .copyright{font-size:14.5px}
+  /* 모바일 메뉴 · 토스트 */
+  .nav-link{font-size:18px}
+  .toast-msg{font-size:14.5px}
+  /* 3D 히어로 하단 3열 라벨 */
+  .hv-chips .hv-chip{padding:12px 6px 11px}
+  .hv-chips .hv-chip .ic{width:30px;height:30px}
+  .hv-chips .hv-chip .tt{font-size:13.5px}
+  .hv-chips .hv-chip .ts{font-size:11.5px}
+}
+@media (max-width:620px){
+  /* 히어로 배지·아이브로우 (360px에서도 한 줄: v11 폭 294.7px → 약 304px, 여유 ~16px) */
+  .hero-badge{gap:8px;padding:7px 12px 7px 10px}
+  .hero-lockup-en{font-size:12px;letter-spacing:.12em}
+  .hero-lockup-sep{font-size:12.5px}
+  .hero-lockup-kr{font-size:13px}
+  .hero-eyebrow-kr{font-size:13px}
+  .hero-lead{font-size:17px}
+  /* <355px(320 등): v11과 같이 줄바꿈 허용 유지 */
+  .hero-points{gap:8px 18px;font-size:14px}
+  .g-filter{height:40px}
+}
+/* 355~620px: 한 줄 유지 + 확대 (간격·아이콘 축소로 360px 여유 확보) */
+@media (max-width:620px) and (min-width:355px){
+  .hero-points{flex-wrap:nowrap;gap:4px 8px;font-size:clamp(13px,3.5vw,15px);letter-spacing:-.03em}
+  .hero-points li{white-space:nowrap;gap:4px}
+  .hero-points svg{width:14px;height:14px}
+}
+@media (max-width:430px){
+  .hv-chips .hv-chip{padding:12px 4px 11px}
+  .hv-chips .hv-chip .tt{font-size:13px}
+  .hv-chips .hv-chip .ts{font-size:11px}
+}
+@media (max-width:350px){
+  /* 320px: nowrap 버튼 최소폭으로 생기던 1px 가로 넘침 정리 */
+  .contact-actions{grid-template-columns:minmax(0,1fr)}
+  .contact-actions .btn-lg{font-size:15px;padding:0 12px;gap:7px}
+  .contact-actions .btn-md{font-size:15px;padding:0 12px}
+  .hero-ctas .btn-lg{font-size:15.5px;padding:0 16px}
+}
+
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .js .reveal{opacity:1;transform:none;transition:none}
